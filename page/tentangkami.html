@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+      section#hero h2 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 800;
+        font-style: italic;
+      }
+      section#hero div p {
+        font-family: "Poppins", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+      }
+      section#hero div p b {
+        font-family: "Poppins", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+      }
+      section#tujuan h2 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 800;
+        font-style: italic;
+      }
+      section#tujuan p {
+        font-family: "Poppins", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+      }
+    </style>
+    <title>Tentang Kami</title>
+  </head>
+  <body>
+    <!-- Header -->
+    <header
+      class="w-11/12 h-30 mx-auto flex flex-row justify-between fixed left-1/2 -translate-x-1/2"
+    >
+      <div class="h-1/2 w-2/12 my-auto min-w-15">
+        <img
+          src="../img/logocar.jpg"
+          alt="GambarMobil"
+          class="w-full h-full object-cover block"
+        />
+      </div>
+
+      <nav class="py-10 my-auto hidden sm:block">
+        <ul class="list-none flex flex-row gap-5">
+          <li>
+            <a class="hover:bg-red-300 p-3" href="../index.html">Beranda</a>
+          </li>
+          <li>
+            <a class="hover:bg-red-300 p-3" href="#hero">Tentang Kami</a>
+          </li>
+          <li class="hover:scale-110 transition duration-500">
+            <a href="sewamobil.html" class="bg-red-700 text-white py-2 px-2.5"
+              >Sewa Sekarang</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <div
+        id="menu"
+        class="block sm:hidden py-10 my-auto text-3xl pr-10 active:text-red-700"
+      >
+        <i data-feather="menu"></i>
+      </div>
+    </header>
+    <!-- Header END -->
+    <!-- MenuBar -->
+    <section
+      id="menubar"
+      class="fixed right-0 top-30 w-1/2 flex justify-center h-full transition duration-200 translate-x-full"
+    >
+      <div class="w-full h-full bg-red-700 absolute opacity-10"></div>
+      <ul class="list-none flex flex-col gap-7 py-20 relative z-10">
+        <li><a href="../index.html">Beranda</a></li>
+        <li><a href="#hero">Tentang Kami</a></li>
+        <li><a href="sewamobil.html">Sewa Sekaramg</a></li>
+      </ul>
+    </section>
+    <!-- MenuBar END -->
+    <!-- Hero -->
+    <section id="hero" class="pt-50 w-11/12 mx-auto">
+      <h2 class="text-3xl">Siapa Kami ?</h2>
+      <div class="p-5 flex flex-col gap-7 shadow-lg mt-20">
+        <p>
+          Sewa <b>Nusantara</b> berawal dari pengalaman dan keresahan terhadap
+          layanan penyewaan mobil yang sering kali rumit, kurang transparan,
+          serta tidak memberikan rasa aman bagi pelanggan. Banyak penyewa
+          kesulitan mendapatkan informasi yang jelas mengenai kondisi kendaraan,
+          harga sewa, maupun proses pemesanan yang efisien. Dari kondisi
+          tersebut lahir gagasan untuk membangun sebuah layanan penyewaan mobil
+          yang tidak hanya mudah diakses, tetapi juga mengedepankan kejujuran,
+          keterbukaan, dan kualitas pelayanan. Dengan semangat memperbaiki
+          pengalaman pengguna, Sewa Nusantara dirintis sebagai solusi yang mampu
+          menjawab kebutuhan transportasi masyarakat modern.
+        </p>
+        <p>
+          Nama Nusantara dipilih sebagai simbol keberagaman dan luasnya wilayah
+          Indonesia, sekaligus mencerminkan cita-cita untuk menjangkau berbagai
+          lapisan masyarakat di berbagai daerah. Sewa Nusantara dibangun dengan
+          visi menghadirkan sistem penyewaan mobil yang terintegrasi, di mana
+          pengguna dapat dengan mudah memilih kendaraan sesuai kebutuhan,
+          mengetahui harga secara transparan, serta melakukan pemesanan tanpa
+          proses yang berbelit-belit. Setiap kendaraan yang tersedia dikelola
+          dengan standar perawatan yang baik, sehingga keama nan dan kenyamanan
+          perjalanan tetap terjaga.
+        </p>
+        <p>
+          Seiring perkembangan teknologi dan meningkatnya mobilitas masyarakat,
+          Sewa Nusantara terus berinovasi untuk memberikan layanan yang lebih
+          profesional dan terpercaya. Tidak hanya berfokus pada penyediaan
+          kendaraan, Sewa Nusantara juga berkomitmen membangun hubungan jangka
+          panjang dengan pelanggan melalui pelayanan yang responsif dan
+          bertanggung jawab. Dengan landasan nilai tersebut, Sewa Nusantara
+          hadir sebagai mitra perjalanan yang siap mendukung berbagai kebutuhan
+          transportasi, baik untuk keperluan pribadi, bisnis, maupun wisata di
+          seluruh penjuru Nusantara.
+        </p>
+      </div>
+    </section>
+    <!-- Hero END -->
+    <!-- Tujuan  -->
+    <section id="tujuan" class="mt-20 w-11/12 mx-auto mb-40">
+      <h2 class="text-3xl">Tujuan Kami</h2>
+      <p class="p-5 shadow-lg mt-20">
+        Tujuan dibuatnya bisnis Sewa Nusantara adalah untuk menyediakan layanan
+        penyewaan mobil yang aman, terpercaya, dan mudah diakses oleh
+        masyarakat. Bisnis ini bertujuan menjawab kebutuhan transportasi yang
+        efisien dengan menghadirkan sistem pemesanan yang sederhana, informasi
+        harga yang transparan, serta armada kendaraan yang terawat dan layak
+        jalan. Melalui pelayanan yang profesional, Sewa Nusantara ingin
+        memberikan rasa nyaman dan kepercayaan kepada pelanggan dalam setiap
+        perjalanan yang dilakukan.
+      </p>
+    </section>
+    <!-- Tujuan END -->
+    <!-- Footer -->
+    <footer
+      class="flex flex-row relative bottom-0 sm:justify-between h-24 w-11/12 mx-auto border-t-2 pt-9 flex-wrap gap-11 justify-center"
+    >
+      <span class=""
+        >© 2025 Nusantara. All Rights Reserved. Powered by
+        <b class="text-orange-500">HTML</b>, <b class="text-blue-500">CSS</b>,
+        and <b class="text-yellow-300">JavaScript</b>.</span
+      >
+      <ul class="flex gap-6 pb-5">
+        <li class="flex gap-3">
+          <i data-feather="instagram"></i>@rizkyfadil00
+        </li>
+        <li class="flex gap-3"><i data-feather="phone"></i>089512346754</li>
+      </ul>
+    </footer>
+    <!-- Footer END -->
+    <script>
+      feather.replace();
+    </script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const menu = document.getElementById("menu");
+        const menubar = document.getElementById("menubar");
+
+        menu.addEventListener("click", () => {
+          menubar.classList.toggle("translate-x-0");
+          menubar.classList.toggle("translate-x-full");
+        });
+
+        document.addEventListener("click", (e) => {
+          e.stopPropagation();
+          if (!menubar.contains(e.target) && !menu.contains(e.target)) {
+            menubar.classList.remove("translate-x-0");
+            menubar.classList.add("translate-x-full");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Penyewaan</title>
+    <style>
+      section#baratas h1 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 800;
+        font-style: italic;
+      }
+      section#daftar article div h2 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 600;
+        font-style: normal;
+      }
+      section#daftar article div p {
+        font-family: "Poppins", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+      }
+      @keyframes geser {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+      .berputar {
+        animation: geser 1s;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header
+      class="w-11/12 h-30 mx-auto flex flex-row justify-between absolute left-1/2 -translate-x-1/2"
+    >
+      <div class="h-1/2 w-2/12 my-auto min-w-40 mx-auto">
+        <img
+          src="../img/logocar.jpg"
+          alt="GambarMobil"
+          class="w-full h-full object-cover block"
+        />
+      </div>
+    </header>
+
+    <!-- Header END -->
+    <!-- MenuBar -->
+    <section
+      id="menubar"
+      class="fixed right-0 top-30 w-1/2 flex justify-center h-full transition duration-200 translate-x-full"
+    >
+      <div class="w-full h-full bg-red-700 absolute opacity-10"></div>
+      <ul class="list-none flex flex-col gap-7 py-20 relative z-10">
+        <li><a href="../index.html">Beranda</a></li>
+        <li><a href="tentangkami.html">Tentang Kami</a></li>
+      </ul>
+    </section>
+    <!-- MenuBar END -->
+    <!-- Baratas -->
+    <section id="baratas" class="pt-30 w-11/12 mx-auto">
+      <h1 class="text-3xl w-4/12 mx-auto text-center">
+        Daftar Mobil <b class="text-red-700">Nusantara</b>
+      </h1>
+      <div
+        class="flex flex-row w-4/12 mx-auto justify-center gap-8 mt-10 relative"
+      >
+        <span id="search" class="cursor-pointer relative z-30"
+          ><i data-feather="search"></i
+        ></span>
+
+        <span class="cursor-pointer"><i data-feather="shopping-cart"></i></span>
+        <span
+          ><a href="../index.html"><i data-feather="home"></i></a
+        ></span>
+      </div>
+    </section>
+    <!-- Baratas END-->
+    <!-- Daftar Mobil -->
+    <section
+      id="daftar"
+      class="w-11/12 mx-auto my-40 flex flex-row flex-wrap justify-center gap-15"
+    >
+      <article
+        class="w-1/4 p-7 min-w-80 shadow-xl hover:scale-110 transition duration-300 box-content"
+      >
+        <div class="border border-red-700 h-2/4 mx-auto">
+          <img
+            src="../img/mobil1.png"
+            alt="mobil1"
+            class="w-full h-full object-cover block"
+          />
+        </div>
+        <div class="mx-auto">
+          <h2 class="pt-3">
+            Lamborghini - Galardo 2012 |
+            <span class="text-green-700">Tersedia</span>
+          </h2>
+          <p class="mt-10">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae,
+            repudiandae. Lorem ipsum dolor sit, amet consectetur adipisicing.
+          </p>
+          <span class="text-red-700 cursor-pointer">Lanjut Sewa ></span>
+        </div>
+      </article>
+      <article
+        class="w-1/4 p-7 min-w-80 shadow-xl hover:scale-110 transition duration-300 box-content"
+      >
+        <div class="border border-red-700 h-2/4 mx-auto">
+          <img
+            src="../img/mobil3.jpg"
+            alt="mobil1"
+            class="w-full h-full object-cover block"
+          />
+        </div>
+        <div class="mx-auto">
+          <h2 class="pt-3">
+            Honda - Civic X12 2020 |
+            <span class="text-green-700">Tersedia</span>
+          </h2>
+          <p class="mt-10">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae,
+            repudiandae. Lorem ipsum dolor sit, amet consectetur adipisicing.
+          </p>
+          <span class="text-red-700 cursor-pointer">Lanjut Sewa ></span>
+        </div>
+      </article>
+      <article
+        class="w-1/4 p-7 min-w-80 shadow-xl hover:scale-110 transition duration-300 box-content"
+      >
+        <div class="border border-red-700 h-2/4 mx-auto">
+          <img
+            src="../img/mobil2.jpg"
+            alt="mobil1"
+            class="w-full h-full object-cover block"
+          />
+        </div>
+        <div class="mx-auto">
+          <h2 class="pt-3">
+            Toyota - Supra Fit 2012 |
+            <span class="text-green-700">Tersedia</span>
+          </h2>
+          <p class="mt-10">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae,
+            repudiandae. Lorem ipsum dolor sit, amet consectetur adipisicing.
+          </p>
+          <span class="text-red-700 cursor-pointer">Lanjut Sewa ></span>
+        </div>
+      </article>
+    </section>
+    <!-- Daftar Mobil END-->
+    <script>
+      feather.replace();
+    </script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const menu = document.getElementById("menu");
+        const menubar = document.getElementById("menubar");
+        const search = document.getElementById("search");
+        const srcbox = document.getElementById("srcbox");
+
+        search.addEventListener("click", () => {
+          search.classList.add("berputar");
+          setTimeout(() => {
+            search.classList.remove("berputar");
+          }, 1000);
+          srcbox.classlist.toggle("hidden");
+          srcbox.classList.toggle("absolute");
+        });
+      });
+    </script>
+  </body>
+</html>

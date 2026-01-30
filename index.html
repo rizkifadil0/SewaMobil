@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <title>Nusantara</title>
+    <style>
+      section#hero h1 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 800;
+        font-style: italic;
+      }
+      section#keunggulan h2 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 800;
+        font-style: italic;
+      }
+      section#hero p {
+        font-family: "Poppins", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+      }
+      h3 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 700;
+        font-style: Normal;
+      }
+      footer span {
+        font-family: "Poppins", sans-serif;
+        font-weight: 700;
+        font-style: Normal;
+      }
+      section#menubar ul li {
+        font-family: "Poppins", sans-serif;
+        font-weight: 700;
+        font-style: Normal;
+      }
+      .s234 {
+        right: -350px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header
+      class="w-11/12 h-30 mx-auto flex flex-row justify-between fixed left-1/2 -translate-x-1/2"
+    >
+      <div class="h-1/2 w-2/12 my-auto min-w-15">
+        <img
+          src="img/logocar.jpg"
+          alt="GambarMobil"
+          class="w-full h-full object-cover block"
+        />
+      </div>
+
+      <nav class="py-10 my-auto hidden sm:block">
+        <ul class="list-none flex flex-row gap-5">
+          <li><a class="hover:bg-red-300 p-3" href="#hero">Beranda</a></li>
+          <li>
+            <a class="hover:bg-red-300 p-3" href="page/tentangkami.html"
+              >Tentang Kami</a
+            >
+          </li>
+          <li class="hover:scale-110 transition duration-500">
+            <a
+              href="page/sewamobil.html"
+              class="bg-red-700 text-white py-2 px-2.5"
+              >Sewa Sekarang</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <div
+        id="menu"
+        class="block sm:hidden py-10 my-auto text-3xl pr-10 active:text-red-700"
+      >
+        <i data-feather="menu"></i>
+      </div>
+    </header>
+    <!-- Header END -->
+    <!-- MenuBar -->
+    <section
+      id="menubar"
+      class="fixed right-0 top-30 w-1/2 flex justify-center h-full transition duration-200 translate-x-full"
+    >
+      <div class="w-full h-full bg-red-700 absolute opacity-10"></div>
+      <ul class="list-none flex flex-col gap-7 py-20 relative z-10">
+        <li><a href="#hero">Beranda</a></li>
+        <li><a href="page/tentangkami.html">Tentang Kami</a></li>
+        <li><a href="page/sewamobil.html">Sewa Sekaramg</a></li>
+      </ul>
+    </section>
+    <!-- MenuBar END -->
+    <!-- Hero -->
+    <section id="hero" class="w-11/12 mx-auto pb-20 pt-50">
+      <h1 class="text-3xl">
+        <span class="text-red-700 p-5">Sewa</span>Nusantara
+      </h1>
+      <p class="text-base my-15 sm:w-8/12 shadow-lg p-5 w10/12">
+        Website <b class="font-bold italic">Nusantara</b> adalah platform
+        penyewaan mobil yang dirancang untuk memberikan kemudahan, kenyamanan,
+        dan kepercayaan dalam memenuhi kebutuhan transportasi. Melalui
+        Nusantara, pengguna dapat dengan mudah melihat pilihan kendaraan,
+        mengetahui informasi harga, serta melakukan pemesanan secara praktis
+        tanpa proses yang rumit. Dengan mengutamakan pelayanan profesional dan
+        armada yang terawat, Nusantara hadir sebagai solusi transportasi yang
+        aman dan efisien untuk keperluan pribadi, bisnis, maupun perjalanan
+        wisata.
+      </p>
+      <button
+        class="bg-red-700 text-white py-2 px-2.5 flex flex-row gap-2 hover:scale-110 transition duration-200 group rounded-lg m-2 active:scale-105"
+      >
+        <span class=""><a href="page/sewamobil.html">Mulai Sewa</a></span
+        ><span
+          class="group-hover:translate-x-9 group-hover:text-red-700 transition duration-200 group-active:translate-x-9 group-active:text-red-700"
+          ><i data-feather="arrow-right"></i
+        ></span>
+      </button>
+    </section>
+    <!-- Hero END -->
+    <!-- Keunggulan -->
+    <section id="keunggulan" class="w-11/12 mx-auto pt-50 mb-100">
+      <h2 class="text-3xl pb-20 p-5">Keunggulan</h2>
+      <div
+        class="flex flex-row flex-wrap gap-4 justify-center sm:justify-normal"
+      >
+        <div class="w-80 shadow-lg p-6">
+          <h3 class="text-xl flex flex-row gap-2 pb-8 mx-auto w-1/2">
+            <i data-feather="bar-chart"></i>Murah
+          </h3>
+          <p class="text-base w-full">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ducimus,
+            natus.
+          </p>
+        </div>
+        <div class="w-80 shadow-lg p-6">
+          <h3 class="text-xl flex flex-row gap-2 pb-8 mx-auto w-1/2">
+            <i data-feather="lock"></i>Aman
+          </h3>
+          <p class="text-base w-full">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ducimus,
+            natus.
+          </p>
+        </div>
+        <div class="w-80 shadow-lg p-6">
+          <h3 class="text-xl flex flex-row gap-2 pb-8 mx-auto w-1/2">
+            <i data-feather="zap"></i>Cepat
+          </h3>
+          <p class="text-base w-full">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ducimus,
+            natus.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Keunggulan END -->
+    <!-- Footer -->
+    <footer
+      class="flex flex-row relative bottom-0 sm:justify-between h-24 w-11/12 mx-auto border-t-2 pt-9 flex-wrap gap-11 justify-center"
+    >
+      <span class=""
+        >© 2025 Nusantara. All Rights Reserved. Powered by
+        <b class="text-orange-500">HTML</b>, <b class="text-blue-500">CSS</b>,
+        and <b class="text-yellow-300">JavaScript</b>.</span
+      >
+      <ul class="flex gap-6 pb-5">
+        <li class="flex gap-3">
+          <i data-feather="instagram"></i>@rizkyfadil00
+        </li>
+        <li class="flex gap-3"><i data-feather="phone"></i>089512346754</li>
+      </ul>
+    </footer>
+    <!-- Footer END -->
+    <script>
+      feather.replace();
+    </script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const menu = document.getElementById("menu");
+        const menubar = document.getElementById("menubar");
+
+        menu.addEventListener("click", () => {
+          menubar.classList.toggle("translate-x-0");
+          menubar.classList.toggle("translate-x-full");
+        });
+
+        document.addEventListener("click", (e) => {
+          e.stopPropagation();
+          if (!menubar.contains(e.target) && !menu.contains(e.target)) {
+            menubar.classList.remove("translate-x-0");
+            menubar.classList.add("translate-x-full");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
